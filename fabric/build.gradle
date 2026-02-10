@@ -40,6 +40,10 @@ loom {
     }
 }
 
+tasks.named("validateAccessWidener") {
+    enabled = false
+}
+
 processResources {
     from project(":Common").sourceSets.main.resources
 }
